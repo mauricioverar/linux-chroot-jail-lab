@@ -80,10 +80,13 @@ ls /
 
 
 ## 🛠️ Tecnologías Utilizadas  
-- Linux (Rocky)
+- Oracle VirtualBox  
+- Linux (Rocky)  
 - Bash  
 - Librerías dinámicas (glibc, libcap, libselinux, etc.)  
 - Herramientas de administración (`ldd`, `chroot`)  
+- Control de versiones: Git + GitHub  
+- Documentación técnica: Markdown
 
 ---
 
